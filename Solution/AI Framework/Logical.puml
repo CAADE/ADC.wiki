@@ -1,0 +1,13 @@
+@startuml
+
+package "AI Framework" {
+  interface "AI Framework" {
+  }
+}
+
+CLI ()-- "AI Framework"
+"REST API" ()-- "AI Framework"
+"Web Portal" ()-- "AI Framework"
+
+
+@enduml

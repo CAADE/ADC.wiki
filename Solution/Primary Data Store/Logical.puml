@@ -1,0 +1,13 @@
+@startuml
+
+package "Primary Data Store" {
+  interface "Primary Data Store" {
+  }
+}
+
+CLI ()-- "Primary Data Store"
+"REST API" ()-- "Primary Data Store"
+"Web Portal" ()-- "Primary Data Store"
+
+
+@enduml

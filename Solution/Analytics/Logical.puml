@@ -1,0 +1,13 @@
+@startuml
+
+package "Analytics" {
+  interface "Analytics" {
+  }
+}
+
+CLI ()-- "Analytics"
+"REST API" ()-- "Analytics"
+"Web Portal" ()-- "Analytics"
+
+
+@enduml

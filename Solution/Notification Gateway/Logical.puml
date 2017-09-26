@@ -1,0 +1,13 @@
+@startuml
+
+package "Notification Gateway" {
+  interface "Notification Gateway" {
+  }
+}
+
+CLI ()-- "Notification Gateway"
+"REST API" ()-- "Notification Gateway"
+"Web Portal" ()-- "Notification Gateway"
+
+
+@enduml

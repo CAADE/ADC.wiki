@@ -1,0 +1,13 @@
+@startuml
+
+package "Feedback Gateway" {
+  interface "Feedback Gateway" {
+  }
+}
+
+CLI ()-- "Feedback Gateway"
+"REST API" ()-- "Feedback Gateway"
+"Web Portal" ()-- "Feedback Gateway"
+
+
+@enduml

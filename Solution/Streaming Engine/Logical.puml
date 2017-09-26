@@ -1,0 +1,13 @@
+@startuml
+
+package "Streaming Engine" {
+  interface "Streaming Engine" {
+  }
+}
+
+CLI ()-- "Streaming Engine"
+"REST API" ()-- "Streaming Engine"
+"Web Portal" ()-- "Streaming Engine"
+
+
+@enduml

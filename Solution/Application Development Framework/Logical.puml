@@ -1,0 +1,13 @@
+@startuml
+
+package "Application Development Framework" {
+  interface "Application Development Framework" {
+  }
+}
+
+CLI ()-- "Application Development Framework"
+"REST API" ()-- "Application Development Framework"
+"Web Portal" ()-- "Application Development Framework"
+
+
+@enduml

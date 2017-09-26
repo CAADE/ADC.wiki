@@ -1,0 +1,8 @@
+@startuml
+Car1 -> DC1: Send Data
+Car1 -> Car1 : Move to another Geo Location
+Car1 -> DC2: Send Data
+Car1 -> Car1 : Move to another Geo Location
+Car1 -> DC3: Send Data
+
+@enduml

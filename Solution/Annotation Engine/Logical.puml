@@ -1,0 +1,13 @@
+@startuml
+
+package "Annotation Engine" {
+  interface "Annotation Engine" {
+  }
+}
+
+CLI ()-- "Annotation Engine"
+"REST API" ()-- "Annotation Engine"
+"Web Portal" ()-- "Annotation Engine"
+
+
+@enduml

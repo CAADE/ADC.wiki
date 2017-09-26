@@ -1,0 +1,13 @@
+@startuml
+
+package "Ingestion Engine" {
+  interface "Ingestion Engine" {
+  }
+}
+
+CLI ()-- "Ingestion Engine"
+"REST API" ()-- "Ingestion Engine"
+"Web Portal" ()-- "Ingestion Engine"
+
+
+@enduml

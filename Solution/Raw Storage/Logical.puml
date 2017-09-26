@@ -1,0 +1,13 @@
+@startuml
+
+package "Raw Storage" {
+  interface "Raw Storage" {
+  }
+}
+
+CLI ()-- "Raw Storage"
+"REST API" ()-- "Raw Storage"
+"Web Portal" ()-- "Raw Storage"
+
+
+@enduml

@@ -1,1 +1,40 @@
-Welcome to the ADC wiki!
+# Architectural Overview
+
+_Description_
+
+## [Users](Actors)
+
+ * _Actor_
+
+## High level Use Cases
+
+* _UseCases_
+
+![Image](./UseCases/UseCases.png)
+
+## Logical Architecture
+
+_Description_
+
+![Image](./Solution/Logical.png)
+
+_Systems_
+
+## Process Architecture
+
+![Image](./Solution/Process.png)
+
+## Deployment model
+
+_Description_
+
+![Image](./Solution/Deployment.png)
+
+## Physical Architecture
+
+_Description_
+
+![Image](./Solution/Physical.png)
+
+_Systems_
+

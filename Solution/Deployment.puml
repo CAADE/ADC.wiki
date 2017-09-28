@@ -27,7 +27,7 @@ package  adc #dddddd {
 
   Car1 --- C3
   AG -- PA3
-  CS --> AS1
+  CS ---> AS1
   Car2 --- Cloud2
 
   FC -- Cloud1

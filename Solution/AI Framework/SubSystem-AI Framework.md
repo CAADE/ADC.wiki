@@ -6,7 +6,7 @@ AI Framework is a subsystem of adc ...
 
 * 
 
-![Image](./Solution/AI Framework/UseCases.png)
+![Image](Solution/AI Framework/UseCases.png)
 
 ## Actors
 
@@ -14,11 +14,11 @@ AI Framework is a subsystem of adc ...
 
 * [User](User)
 
-![Image](./Solution/AI Framework/UserInteraction.png)
+![Image](Solution/AI Framework/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/AI Framework/SubSystem-AI Framework.md)
+* [SubSystem](Solution/AI Framework/SubSystem-AI Framework.md)
 * 
 
 ## Interface
@@ -31,17 +31,17 @@ AI Framework is a subsystem of adc ...
 
 *
 
-![Image](./Solution/AI Framework/Logical.png)
+![Image](Solution/AI Framework/Logical.png)
 
 ## Activities and Flows 
 
-![Image](./Solution/AI Framework/Process.png)
+![Image](Solution/AI Framework/Process.png)
 
 ## Deployment Architecture
 
-![Image](./Solution/AI Framework/Deployment.png)
+![Image](Solution/AI Framework/Deployment.png)
 
 ## Physical Architecture
 
-![Image](./Solution/AI Framework/Physical.png)
+![Image](Solution/AI Framework/Physical.png)
 

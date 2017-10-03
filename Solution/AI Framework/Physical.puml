@@ -1,6 +1,6 @@
 @startuml
 
-package AI Framework {
+package "AI Framework" {
 component component1
 component component2
 interface i1

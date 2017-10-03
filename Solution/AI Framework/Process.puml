@@ -4,15 +4,4 @@ partition "AI Framework" {
 
 }
 
-partition SubSystem  #cccccc {
-  (*) --> "Create Project"
-  --> "Write Code"
-}
-
-partition "AI Framework" {
-  "Write Code" --> "Test Code"
-  "Test Code" --> "Deploy Code"
-  "Deploy Code" --> (*)
-}
-
 @enduml

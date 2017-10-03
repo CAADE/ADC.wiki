@@ -7,7 +7,7 @@ _Description_
  * [Alert System](Actor-Alert-Systems)
  * [Application Developer](Actor-Application-Developer)
  * [Automobile](Actor-Automobile)
- * [External Systems](Actor-External-System)
+ * [External Systems](Actor-External-Systems)
  * [Operation Manager](Actor-Operation-Manager)
  * [Stack Developer](Actor-Stack-Developer)
 

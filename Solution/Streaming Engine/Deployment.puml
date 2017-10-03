@@ -1,6 +1,6 @@
 @startuml
 
-package  Streaming Engine {
+package  "Streaming Engine" {
   cloud cloud1
   node node1
   artifact artifact1

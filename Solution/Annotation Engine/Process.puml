@@ -4,15 +4,4 @@ partition "Annotation Engine" {
 
 }
 
-partition SubSystem  #cccccc {
-  (*) --> "Create Project"
-  --> "Write Code"
-}
-
-partition "Annotation Engine" {
-  "Write Code" --> "Test Code"
-  "Test Code" --> "Deploy Code"
-  "Deploy Code" --> (*)
-}
-
 @enduml

@@ -1,7 +1,7 @@
 @startuml
 
 
-top to bottom direction
+left to right direction
 
 actor Automobile
 actor "Alert Systems" as AS
@@ -10,18 +10,18 @@ actor "Mobility Services" as MS
 actor "Application Developer" as AD
 actor "Operation Manager" as Ops
 actor "Stack Developer" as Stack
-rectangle adc {
+rectangle adc #dddddd {
   Automobile -- (ADAS)
   Automobile -- (Dynamic Mapping)
   Automobile -- (In Vehicle Infomatics)
   Automobile -- (Telematics)
-  (Telematics) -- AS
-  (Telematics) -- MS
-  (Dynamic Mapping) -- AS
-  (In Vehicle Infomatics) -- EA
-  Ops -- (Manage Infrastructure)
-  AD -- (Manage Applications)
-  Stack -- (Manage Services)
+  (Telematics) --> AS
+  (Telematics) --> MS
+  (Dynamic Mapping) --> AS
+  (In Vehicle Infomatics) --> EA
+  Ops --> (Manage Infrastructure)
+  AD --> (Manage Applications)
+  Stack --> (Manage Services)
 }
 
 @enduml

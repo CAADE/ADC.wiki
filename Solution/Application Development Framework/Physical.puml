@@ -1,6 +1,6 @@
 @startuml
 
-package Application Development Framework {
+package "Application Development Framework" {
 component component1
 component component2
 interface i1

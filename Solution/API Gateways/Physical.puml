@@ -1,6 +1,6 @@
 @startuml
 
-package API Gateways {
+package "API Gateways" {
 component component1
 component component2
 interface i1

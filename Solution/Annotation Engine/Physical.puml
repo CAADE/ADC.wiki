@@ -1,6 +1,6 @@
 @startuml
 
-package Annotation Engine {
+package "Annotation Engine" {
 component component1
 component component2
 interface i1

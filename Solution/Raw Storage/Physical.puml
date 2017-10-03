@@ -1,6 +1,6 @@
 @startuml
 
-package Raw Storage {
+package "Raw Storage" {
 component component1
 component component2
 interface i1

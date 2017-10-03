@@ -1,6 +1,6 @@
 @startuml
 
-package  API Gateways {
+package  "API Gateways" {
   cloud cloud1
   node node1
   artifact artifact1

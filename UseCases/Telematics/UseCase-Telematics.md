@@ -4,17 +4,28 @@ _Description_
 
 ## Actors
 
-* _Actors_
+* [Alert Systems](Actor-Alert-Systems)
+* [Automobile](Actor-Automobile)
+* [External Systems](Actor-External-Systems)
 
 ## Activities
 
-![Image](./UseCases/Telematics/Activities.png)
+![Image](UseCases/Telematics/Activities.png)
 
 * _Activities_
 
 ## Detail Scenarios
 
-* _Scenarios_
+* Car Moving between Data Centers
+
+### Car Moving between Data Centers
+As cars move between geographical boundries the cars connectivity move between data centers.
+The system needs to be able to keep data in specific geos according to different lawws 
+and regulations on where the data was collected. Aggregation between the data centers
+is important but keeping the data in specific data centers is important as well.
+
+![Image](UseCases/Telematics/Car moving between DC.png)
+
 
 ## Systems Involved
 

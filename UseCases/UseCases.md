@@ -5,7 +5,7 @@ _description_
 * [ADAS](UsesCases-ADAS)
 * [Dynamic Mapping](UseCases-Dynamic-Mapping)
 * [Telematics](UseCases-Telematics)
-* [In Venhicle Informations](UseCases-In-Vehicle-Infomatics)
+* [In Vehicle Informations](UseCases-In-Vehicle-Infomatics)
 * [Manage Applications](UseCases-Manage-Applications)
 * [Manage Infrastructure](UseCases-Manage-Infrastructure)
 * [Manage Services](UseCases-Manage-Services)

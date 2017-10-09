@@ -52,25 +52,25 @@ _Description_
 
 _Description_
 
-![Image](Solution/Logical.png)
+![Image](./Solution/Logical.png)
 
 _Systems_
 
 ## Process Architecture
 
-![Image](Solution/Process.png)
+![Image](./Solution/Process.png)
 
 ## Deployment model
 
 _Description_
 
-![Image](Solution/Deployment.png)
+![Image](./Solution/Deployment.png)
 
 ## Physical Architecture
 
 _Description_
 
-![Image](Solution/Physical.png)
+![Image](./Solution/Physical.png)
 
 _Systems_
 

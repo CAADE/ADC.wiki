@@ -10,21 +10,12 @@ package adc  #dddddd {
     package "Analytics" { }
     package "Deep Learning" { }
     package "Data Exchange" { }
-    "Specialized Applications" -- "Cloud Connected Car"
-    "Specialized Applications" -- "Analytics"
-    "Cloud Connected Car" -- "Analytics"
-    "Specialized Applications" -- "Deep Learning"
-    "Deep Learning" -- "Analytics"
-    "Specialized Applications" -- "Data Exchange"
   }
   package "Cloud Stack" #aaffaa {
     package Cloudlet { }
     package "Hybrid Cloud" { }
     package "Software Defined Infrastructure" { }
     package "Data Lake" { }
-    Cloudlet - "Hybrid Cloud"
-    "Hybrid Cloud" - "Software Defined Infrastructure"
-    "Software Defined Infrastructure" -- "Data Lake"
   }
   package "Hardware Stack" #ffffaa {
     package "Cloud Scalable Unit" { }
@@ -32,8 +23,6 @@ package adc  #dddddd {
     package "Data Scalable Unit" { }
     package "RSD Composible" { }
 
-    "Cloud Scalable Unit" -- "RSD Composible"
-    "HPC Scalable Unit" -- "RSD Composible"
   }
 }
 "Service Stack" -- "Cloud Stack"

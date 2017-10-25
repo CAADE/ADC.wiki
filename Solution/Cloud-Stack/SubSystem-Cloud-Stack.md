@@ -1,6 +1,10 @@
 # Cloud-Stack
 
-Cloud-Stack is a subsystem of adc ...
+Cloud-Stack is a subsystem of Automotive Data Center connects multiple data centers and public cloud
+together. This abstracts the hardware away from the application and service layer. The Cloud 
+Stack utilizes the [C3 Architecture](http://github.com/CAADE/C3/wiki) and the 
+[Cloudlet Architecture](http://github.com/CAADE/Cloudlet/wiki) to give a federated hybrid cloud
+layer for the Applications in the Data Center.
 
 ## Use Cases
 

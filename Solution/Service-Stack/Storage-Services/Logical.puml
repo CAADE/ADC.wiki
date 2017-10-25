@@ -1,0 +1,14 @@
+@startuml
+
+package "Service-Stack/Storage-Services" {
+    interface "Service-Stack/Storage-Services" {
+
+    }
+    CLI ()-- "Service-Stack/Storage-Services"
+    REST ()-- "Service-Stack/Storage-Services"
+    Web ()-- "Service-Stack/Storage-Services"
+
+}
+
+
+@enduml

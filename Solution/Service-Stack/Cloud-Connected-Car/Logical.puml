@@ -1,0 +1,14 @@
+@startuml
+
+package "Service-Stack/Cloud-Connected-Car" {
+    interface "Service-Stack/Cloud-Connected-Car" {
+
+    }
+    CLI ()-- "Service-Stack/Cloud-Connected-Car"
+    REST ()-- "Service-Stack/Cloud-Connected-Car"
+    Web ()-- "Service-Stack/Cloud-Connected-Car"
+
+}
+
+
+@enduml

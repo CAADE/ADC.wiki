@@ -1,0 +1,14 @@
+@startuml
+
+package "Data-Fabric" {
+    interface "Data-Fabric" {
+
+    }
+    CLI ()-- "Data-Fabric"
+    REST ()-- "Data-Fabric"
+    Web ()-- "Data-Fabric"
+
+}
+
+
+@enduml

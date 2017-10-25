@@ -1,0 +1,14 @@
+@startuml
+
+package "Service-Stack/Connection-Services" {
+    interface "Service-Stack/Connection-Services" {
+
+    }
+    CLI ()-- "Service-Stack/Connection-Services"
+    REST ()-- "Service-Stack/Connection-Services"
+    Web ()-- "Service-Stack/Connection-Services"
+
+}
+
+
+@enduml

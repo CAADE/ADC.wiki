@@ -1,6 +1,8 @@
 # Architectural Overview
 
-_Description_
+The Automotive Data Center is developed to handle new and existing use cases of the automotive 
+industry include but not limited to Autonomous Driving (ADAS), Telemetry, Alert Systems, and 
+new usage models that have not been yet developed to monetize data.
 
 ## [Users](Actors)
 
@@ -27,21 +29,21 @@ _Description_
 
 ![Image](Overview.png)
 
-### Service Stack
+### [Service Stack](SubSystem-Service-Stack)
 
 * Cloud Connected Car (Ingestion, Annotation, Streaming, Data Storage)
 * Specialized Applications (ADAS, Telematics, IVI, Dynamic Mapping)
 * Analytics, AI and Deep Learning
 * Connectivity to External Applications and data sources
 
-### Cloud Stack
+### [Cloud Stack](SubSystem-Cloud-Stack)
 
 * Cloudlet (Multi-cloud) connectivity
 * Hybrid Cloud for connectivity between private and public Clouds.
 * Software Define Infrastructure (Compute, Storage and Network)
 * Data Lake (Hot, Warm and Cold Storage)
 
-### Hardware Stack
+### [Hardware Stack](SubSystem-Hardware-Stack)
 
 * Cloud Scalable Units (Scale Out General Cloud Racks)
 * High Performance Scalable Units ( Specialized HPC hardware)

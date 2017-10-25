@@ -9,12 +9,11 @@ package adc  #dddddd {
     package "Specialized Applications" { }
     package "Analytics" { }
     package "Deep Learning" { }
-    package "Data Exchange" { }
   }
   package "Cloud Stack" #aaffaa {
+    package "Data Collaboration Cloud" { }
     package Cloudlet { }
     package "Hybrid Cloud" { }
-    package "Software Defined Infrastructure" { }
     package "Data Lake" { }
   }
   package "Hardware Stack" #ffffaa {

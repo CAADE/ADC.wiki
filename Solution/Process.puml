@@ -1,4 +1,5 @@
 @startuml
+
 |Automobile|
 start
 :Collect Data;

@@ -1,13 +1,23 @@
 @startuml
 
-package "Service-Stack/Storage-Services" {
-    interface "Service-Stack/Storage-Services" {
+package "Storage-Services" {
+    interface "Storage-Services" as SS {
 
     }
-    CLI ()-- "Service-Stack/Storage-Services"
-    REST ()-- "Service-Stack/Storage-Services"
-    Web ()-- "Service-Stack/Storage-Services"
+    CLI ()-- SS
+    REST ()-- SS
+    Web ()-- SS
 
+    package "Raw Storage" as RS {
+    }
+    package "Primary Data Store" as PDS {
+    }
+    package "Secondary Data Store" as SDS {
+    }
+
+    SS --> RS
+    SS --> PDS
+    SS --> SDS
 }
 
 

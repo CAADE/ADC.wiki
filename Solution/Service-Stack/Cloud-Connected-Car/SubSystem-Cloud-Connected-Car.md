@@ -29,7 +29,11 @@ Service-Stack/Cloud-Connected-Car is a subsystem of adc ...
 
 ## Logical Artifacts
 
-*
+* [AI Framework](SubSystem-AI-Framework)
+* [Analytics](SubSystem-Analytics)
+* [Annotation Engine](SubSystem-Annotation-Engine)
+* [Ingestion Engine](SubSystem-Ingestion-Engine)
+* [Streaming Engine](SubSystem-Streaming-Engine)
 
 ![Image](./Solution/Service-Stack/Cloud-Connected-Car/Logical.png)
 

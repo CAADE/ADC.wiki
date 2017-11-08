@@ -31,10 +31,10 @@ new usage models that have not been yet developed to monetize data.
 
 ### [Service Stack](SubSystem-Service-Stack)
 
-* Cloud Connected Car (Ingestion, Annotation, Streaming, Data Storage)
+* [Cloud Connected Car](SubSystem-Cloud-Connected-Car) (Ingestion, Annotation, Streaming, Data Storage)
 * Specialized Applications (ADAS, Telematics, IVI, Dynamic Mapping)
-* Analytics, AI and Deep Learning
-* Connectivity to External Applications and data sources
+* [Analytics](SubSystem-Analytics), [AI and Deep Learning](SubSystem-AI-Framework)
+* [Connectivity](SubSystem-Connection-Services) to External Applications and data sources
 
 ### [Cloud Stack](SubSystem-Cloud-Stack)
 

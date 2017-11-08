@@ -29,7 +29,9 @@ Service-Stack/Storage-Services is a subsystem of adc ...
 
 ## Logical Artifacts
 
-*
+* [Primary Data Store](SubSystem-Primary-Data-Store)
+* [Secondaray Data Store](SubSystem-Secondary-Data-Store)
+* [Raw Storage](SubSystem-Raw-Storage)
 
 ![Image](./Solution/Service-Stack/Storage-Services/Logical.png)
 

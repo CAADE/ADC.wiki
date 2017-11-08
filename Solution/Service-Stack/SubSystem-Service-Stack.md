@@ -24,15 +24,12 @@ applications for the automotive industry. The Services Stack is built to work on
 * [SubSystem](./Solution/Service-Stack/SubSystem-Service-Stack.md)
 * 
 
-## Interface
-
-* CLI - Command Line Interface
-* REST-API - 
-* Portal - Web Portal
-
 ## Logical Artifacts
 
-*
+* [Application Development Framework](SubSystem-Application-Developer-Framework)
+* [Cloud Connected Car](SubSystem-Cloud-Connected-Car)
+* [Connection Services](SubSystem-Connection-Services)
+* [Storage Service](SubSystem-Storage-Service)
 
 ![Image](./Solution/Service-Stack/Logical.png)
 

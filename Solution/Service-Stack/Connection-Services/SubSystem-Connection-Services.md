@@ -29,7 +29,9 @@ Service-Stack/Connection-Services is a subsystem of adc ...
 
 ## Logical Artifacts
 
-*
+* [API Gateways](SubSystem-API-Gateways)
+* [Feedback Gateway](SubSystem-Feedback-Gateway)
+* [Notification Gateway](SubSystem-Notification-Gateway)
 
 ![Image](./Solution/Service-Stack/Connection-Services/Logical.png)
 

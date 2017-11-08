@@ -8,7 +8,12 @@ layer for the Applications in the Data Center.
 
 ## Use Cases
 
-* 
+* [Add Cloudlet](UseCase-Manage-Cloudlets)
+* [Manage Cloudlets](UseCase-Manage-Cloudlets)
+* [Manage Policies](UseCase-Manage-Policies)
+* [Manage Data Exchange](UseCase-Manage-Data-Exchange)
+* [Manage Data Coordination](UseCase-Manage-Data-Coordination)
+
 
 ![Image](./Solution/Cloud-Stack/UseCases.png)
 
@@ -16,14 +21,9 @@ layer for the Applications in the Data Center.
 
 ### Users 
 
-* [User](User)
+* [Operation Manager](Actor-Operation-Manager)
 
 ![Image](./Solution/Cloud-Stack/UserInteraction.png)
-
-### Uses
-
-* [SubSystem](./Solution/Cloud-Stack/SubSystem-Cloud-Stack.md)
-* 
 
 ## Interface
 
@@ -33,7 +33,12 @@ layer for the Applications in the Data Center.
 
 ## Logical Artifacts
 
-*
+* [Cloudlet](https://github.com/CAADE/Cloudlet/wiki)
+* [Common Cloud Core](https://github.com/CAADE/C3/wiki)
+* [Data Coordinator](SubSystem-Data-Coordinator)
+* [Data Fabric](SubSystem-Data-Fabric)
+* [Data Exchange](SubSystem-DataExchange)
+* [Data Lake](SubSystem-Data-Lake)
 
 ![Image](./Solution/Cloud-Stack/Logical.png)
 

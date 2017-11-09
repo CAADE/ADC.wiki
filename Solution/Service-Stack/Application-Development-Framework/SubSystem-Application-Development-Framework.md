@@ -14,7 +14,7 @@ Application Development Framework is a subsystem of adc ...
 
 * [User](User)
 
-![Image](./Solution/Servicee-Stack/Application-Development-Framework/UserInteraction.png)
+![Image](./Solution/Service-Stack/Application-Development-Framework/UserInteraction.png)
 
 ### Uses
 
@@ -31,17 +31,17 @@ Application Development Framework is a subsystem of adc ...
 
 *
 
-![Image](./Solution/Servicee-Stack/Application-Development-Framework/Logical.png)
+![Image](./Solution/Service-Stack/Application-Development-Framework/Logical.png)
 
 ## Activities and Flows 
 
-![Image](./Solution/Servicee-Stack/Application-Development-Framework/Process.png)
+![Image](./Solution/Service-Stack/Application-Development-Framework/Process.png)
 
 ## Deployment Architecture
 
-![Image](./Solution/Servicee-Stack/Application-Development-Framework/Deployment.png)
+![Image](./Solution/Service-Stack/Application-Development-Framework/Deployment.png)
 
 ## Physical Architecture
 
-![Image](./Solution/Servicee-Stack/Application-Development-Framework/Physical.png)
+![Image](./Solution/Service-Stack/Application-Development-Framework/Physical.png)
 

@@ -6,7 +6,7 @@ DataExchange is a subsystem of adc ...
 
 * 
 
-![Image](./Solution/DataExchange/UseCases.png)
+![Image](./Solution/Cloud-Stack/DataExchange/UseCases.png)
 
 ## Actors
 
@@ -14,11 +14,11 @@ DataExchange is a subsystem of adc ...
 
 * [User](User)
 
-![Image](./Solution/DataExchange/UserInteraction.png)
+![Image](./Solution/Cloud-Stack/DataExchange/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/DataExchange/SubSystem-DataExchange.md)
+* [SubSystem](./Solution/Cloud-Stack/DataExchange/SubSystem-DataExchange.md)
 * 
 
 ## Interface
@@ -31,17 +31,17 @@ DataExchange is a subsystem of adc ...
 
 *
 
-![Image](./Solution/DataExchange/Logical.png)
+![Image](./Solution/Cloud-Stack/DataExchange/Logical.png)
 
 ## Activities and Flows 
 
-![Image](./Solution/DataExchange/Process.png)
+![Image](./Solution/Cloud-Stack/DataExchange/Process.png)
 
 ## Deployment Architecture
 
-![Image](./Solution/DataExchange/Deployment.png)
+![Image](./Solution/Cloud-Stack/DataExchange/Deployment.png)
 
 ## Physical Architecture
 
-![Image](./Solution/DataExchange/Physical.png)
+![Image](./Solution/Cloud-Stack/DataExchange/Physical.png)
 

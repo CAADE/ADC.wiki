@@ -6,7 +6,7 @@ Analytics is a subsystem of adc ...
 
 * 
 
-![Image](./Solution/Analytics/UseCases.png)
+![Image](./Solution/Service-Stack/Cloud-Connected-Car/Analytics/UseCases.png)
 
 ## Actors
 
@@ -14,11 +14,11 @@ Analytics is a subsystem of adc ...
 
 * [User](User)
 
-![Image](./Solution/Analytics/UserInteraction.png)
+![Image](./Solution/Service-Stack/Cloud-Connected-Car/Analytics/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/Analytics/SubSystem-Analytics.md)
+* [SubSystem](SubSystem-Analytics.md)
 * 
 
 ## Interface
@@ -31,17 +31,17 @@ Analytics is a subsystem of adc ...
 
 *
 
-![Image](./Solution/Analytics/Logical.png)
+![Image](./Solution/Service-Stack/Cloud-Connected-Car/Analytics/Logical.png)
 
 ## Activities and Flows 
 
-![Image](./Solution/Analytics/Process.png)
+![Image](./Solution/Service-Stack/Cloud-Connected-Car/Analytics/Process.png)
 
 ## Deployment Architecture
 
-![Image](./Solution/Analytics/Deployment.png)
+![Image](./Solution/Service-Stack/Cloud-Connected-Car/Analytics/Deployment.png)
 
 ## Physical Architecture
 
-![Image](./Solution/Analytics/Physical.png)
+![Image](./Solution/Service-Stack/Cloud-Connected-Car/Analytics/Physical.png)
 

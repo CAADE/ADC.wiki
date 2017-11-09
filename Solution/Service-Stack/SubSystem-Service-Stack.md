@@ -19,11 +19,6 @@ applications for the automotive industry. The Services Stack is built to work on
 
 ![Image](./Solution/Service-Stack/UserInteraction.png)
 
-### Uses
-
-* [SubSystem](./Solution/Service-Stack/SubSystem-Service-Stack.md)
-* 
-
 ## Logical Artifacts
 
 * [Application Development Framework](SubSystem-Application-Developer-Framework)

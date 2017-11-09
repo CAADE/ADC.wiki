@@ -6,7 +6,7 @@ Data Coordinator is a subsystem of adc ...
 
 * 
 
-![Image](./Solution/Data Coordinator/UseCases.png)
+![Image](./Solution/Cloud-Stack/Data-Coordinator/UseCases.png)
 
 ## Actors
 
@@ -14,11 +14,11 @@ Data Coordinator is a subsystem of adc ...
 
 * [User](User)
 
-![Image](./Solution/Data Coordinator/UserInteraction.png)
+![Image](./Solution/Cloud-Stack/Data-Coordinator/UserInteraction.png)
 
 ### Uses
 
-* [SubSystem](./Solution/Data Coordinator/SubSystem-Data Coordinator.md)
+* [SubSystem](./Solution/Cloud-Stack/Data-Coordinator/SubSystem-Data Coordinator.md)
 * 
 
 ## Interface
@@ -31,17 +31,17 @@ Data Coordinator is a subsystem of adc ...
 
 *
 
-![Image](./Solution/Data Coordinator/Logical.png)
+![Image](./Solution/Cloud-Stack/Data-Coordinator/Logical.png)
 
 ## Activities and Flows 
 
-![Image](./Solution/Data Coordinator/Process.png)
+![Image](./Solution/Cloud-Stack/Data-Coordinator/Process.png)
 
 ## Deployment Architecture
 
-![Image](./Solution/Data Coordinator/Deployment.png)
+![Image](./Solution/Cloud-Stack/Data-Coordinator/Deployment.png)
 
 ## Physical Architecture
 
-![Image](./Solution/Data Coordinator/Physical.png)
+![Image](./Solution/Cloud-Stack/Data-Coordinator/Physical.png)
 

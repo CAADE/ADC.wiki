@@ -61,6 +61,7 @@ systems to utilize the data both derived and raw.
 
 
 ## Process Architecture
+
 As data flows through the system different microservices modify or cleanse the data and then
 it is stored in the Raw Storage or in Primary and Secondary Data Stores depending on the applications
 being created for the Automotive Data Center.

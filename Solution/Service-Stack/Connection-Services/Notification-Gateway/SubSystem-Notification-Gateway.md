@@ -6,7 +6,7 @@ Notification Gateway is a subsystem of adc ...
 
 * 
 
-![Image](./Solution/Connection-Services/Notification-Gateway/UseCases.png)
+![Image](./Solution/Service-Stack/Connection-Services/Notification-Gateway/UseCases.png)
 
 ## Actors
 
@@ -14,7 +14,7 @@ Notification Gateway is a subsystem of adc ...
 
 * [User](User)
 
-![Image](./Solution/Connection-Services/Notification-Gateway/UserInteraction.png)
+![Image](./Solution/Service-Stack/Connection-Services/Notification-Gateway/UserInteraction.png)
 
 ### Uses
 
@@ -31,17 +31,17 @@ Notification Gateway is a subsystem of adc ...
 
 *
 
-![Image](./Solution/Connection-Services/Notification-Gateway/Logical.png)
+![Image](./Solution/Service-Stack/Connection-Services/Notification-Gateway/Logical.png)
 
 ## Activities and Flows 
 
-![Image](./Solution/Connection-Services/Notification-Gateway/Process.png)
+![Image](./Solution/Service-Stack/Connection-Services/Notification-Gateway/Process.png)
 
 ## Deployment Architecture
 
-![Image](./Solution/Connection-Services/Notification-Gateway/Deployment.png)
+![Image](./Solution/Service-Stack/Connection-Services/Notification-Gateway/Deployment.png)
 
 ## Physical Architecture
 
-![Image](./Solution/Connection-Services/Notification-Gateway/Physical.png)
+![Image](./Solution/Service-Stack/Connection-Services/Notification-Gateway/Physical.png)
 

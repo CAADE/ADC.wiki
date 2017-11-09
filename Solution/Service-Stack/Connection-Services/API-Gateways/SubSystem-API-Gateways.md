@@ -6,7 +6,7 @@ API Gateways is a subsystem of adc ...
 
 * 
 
-![Image](./Solution/Connection-Services/API-Gateways/UseCases.png)
+![Image](./Solution/Service-Stack/Connection-Services/API-Gateways/UseCases.png)
 
 ## Actors
 
@@ -14,7 +14,7 @@ API Gateways is a subsystem of adc ...
 
 * [User](User)
 
-![Image](./Solution/Connection-Services/API-Gateways/UserInteraction.png)
+![Image](./Solution/Service-Stack/Connection-Services/API-Gateways/UserInteraction.png)
 
 ### Uses
 
@@ -31,17 +31,17 @@ API Gateways is a subsystem of adc ...
 
 *
 
-![Image](./Solution/Connection-Services/API-Gateways/Logical.png)
+![Image](./Solution/Service-Stack/Connection-Services/API-Gateways/Logical.png)
 
 ## Activities and Flows 
 
-![Image](./Solution/Connection-Services/API-Gateways/Process.png)
+![Image](./Solution/Service-Stack/Connection-Services/API-Gateways/Process.png)
 
 ## Deployment Architecture
 
-![Image](./Solution/Connection-Services/API-Gateways/Deployment.png)
+![Image](./Solution/Service-Stack/Connection-Services/API-Gateways/Deployment.png)
 
 ## Physical Architecture
 
-![Image](./Solution/Connection-Services/API-Gateways/Physical.png)
+![Image](./Solution/Service-Stack/Connection-Services/API-Gateways/Physical.png)
 

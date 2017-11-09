@@ -6,7 +6,7 @@ Feedback Gateway is a subsystem of adc ...
 
 * 
 
-![Image](./Solution/Connection-Services/Feedback-Gateway/UseCases.png)
+![Image](./Solution/Service-Stack/Connection-Services/Feedback-Gateway/UseCases.png)
 
 ## Actors
 
@@ -14,7 +14,7 @@ Feedback Gateway is a subsystem of adc ...
 
 * [User](User)
 
-![Image](./Solution/Connection-Services/Feedback-Gateway/UserInteraction.png)
+![Image](./Solution/Service-Stack/Connection-Services/Feedback-Gateway/UserInteraction.png)
 
 ### Uses
 
@@ -31,17 +31,17 @@ Feedback Gateway is a subsystem of adc ...
 
 *
 
-![Image](./Solution/Connection-Services/Feedback-Gateway/Logical.png)
+![Image](./Solution/Service-Stack/Connection-Services/Feedback-Gateway/Logical.png)
 
 ## Activities and Flows 
 
-![Image](./Solution/Connection-Services/Feedback-Gateway/Process.png)
+![Image](./Solution/Service-Stack/Connection-Services/Feedback-Gateway/Process.png)
 
 ## Deployment Architecture
 
-![Image](./Solution/Connection-Services/Feedback-Gateway/Deployment.png)
+![Image](./Solution/Service-Stack/Connection-Services/Feedback-Gateway/Deployment.png)
 
 ## Physical Architecture
 
-![Image](./Solution/Connection-Services/Feedback-Gateway/Physical.png)
+![Image](./Solution/Service-Stack/Connection-Services/Feedback-Gateway/Physical.png)
 

@@ -1,5 +1,4 @@
-# Use Cases for adc
-_description_
+This are the top level use cases for the Automotive Data Center.
 
 ## Use Cases
 * [ADAS](UsesCases-ADAS)

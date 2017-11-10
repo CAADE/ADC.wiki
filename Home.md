@@ -1,5 +1,3 @@
-# Architectural Overview
-
 The Automotive Data Center is developed to handle new and existing use cases of the automotive 
 industry include but not limited to Autonomous Driving (ADAS), Telemetry, Alert Systems, and 
 new usage models that have not been yet developed to monetize data.

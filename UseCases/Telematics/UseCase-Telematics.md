@@ -1,6 +1,5 @@
-# Telematics
-
-_Description_
+Telematics gathers telemetry from the cars and stores them in the data center so 
+applications can harvest valuable information from the data.
 
 ## Actors
 

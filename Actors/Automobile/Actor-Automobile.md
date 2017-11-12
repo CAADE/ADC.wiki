@@ -4,10 +4,10 @@ vary but should be around 200K Bytes per message.
 
 ## Use Cases
 
-* (Register Car)[UseCase-Register-Car]
-* (Deregister Car)[UseCase-Deregister-Car]
-* (Switch Data Center)[UseCase-Switch-Data-Center]
-* (Transmit Telemetry)[Transmit Telemetry]
+* [Register Car](UseCase-Register-Car)
+* [Deregister Car](UseCase-Deregister-Car)
+* [Switch Data Center](UseCase-Switch-Data-Center)
+* [Transmit Telemetry](Transmit Telemetry)
 
 ![Image](./Actors/Automobile/UseCases.png)
 

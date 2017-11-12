@@ -19,7 +19,7 @@ there is an accident.
 When a car crashes it sends a message to the Automotive Data Center notifying the ADC of 
 the location, a photo and the number of people in the car.
 
-![Image](./Actors/Alert Systems/Activity.png)
+![Image](./Actors/Alert-Systems/Activity.png)
 
 ## Workflow
 
@@ -31,7 +31,7 @@ to the ADC through the ingestion engine. The message is then streamed through th
 the registered Alert Systems are notified of the accident and the location of the crash.
 The Alert System then dispatches the closest Emergency Repsonse Vehicles to the crash.
 
-![Image](./Actors/Alert Systems/Workflow.png)
+![Image](./Actors/Alert-Systems/Workflow.png)
 
 ## User Interface
 

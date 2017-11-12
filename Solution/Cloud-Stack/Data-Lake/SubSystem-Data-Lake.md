@@ -1,10 +1,16 @@
-# Cloud-Stack/Data-Lake
+Data Lake is a subsystem Cloud Stack and the Automotive Data Center. The Data Lake consists
+of multiple tiers of storage. Hot->Warm->Cold. Price is the primary reason to have tiers of
+storage. If price/performance can be neutralized then fewer tiers are needed.
 
-Cloud-Stack/Data-Lake is a subsystem of adc ...
+The Data Lake should serve all of the needs of the Service Stack. Including Raw Storage,
+Primary and Secondary Storage.
+
+The Operations Manager is responsible for configuring the Data Lake and the connectivity of 
+the Data Lake to the Data Coordinator.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Cloud-Stack/Data-Lake/UseCases.png)
 
@@ -12,7 +18,7 @@ Cloud-Stack/Data-Lake is a subsystem of adc ...
 
 ### Users 
 
-* [User](User)
+* [Operations Manager](Actor-Operations-Manager)
 
 ![Image](./Solution/Cloud-Stack/Data-Lake/UserInteraction.png)
 

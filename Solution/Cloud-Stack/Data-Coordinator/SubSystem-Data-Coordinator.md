@@ -1,10 +1,17 @@
-# Data Coordinator
+Data Coordinator is a subsystem of ADC and is responsible for coordinating data between
+the data centers. This is for Data that can be moved between data centers based on policies
+and bandwidth capabilities. 
 
-Data Coordinator is a subsystem of adc ...
+Typical data that should be shared between Data Centers are
+* Service Images
+* Service Templates
+* Application Templates
+* Shared Policy Data
+* Shared Registries
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Cloud-Stack/Data-Coordinator/UseCases.png)
 
@@ -12,7 +19,7 @@ Data Coordinator is a subsystem of adc ...
 
 ### Users 
 
-* [User](User)
+* [Operations Manager](Actor-Operations-Manager)
 
 ![Image](./Solution/Cloud-Stack/Data-Coordinator/UserInteraction.png)
 

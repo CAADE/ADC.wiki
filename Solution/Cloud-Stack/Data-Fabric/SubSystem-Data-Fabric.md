@@ -1,10 +1,16 @@
 # Data-Fabric
 
-Data-Fabric is a subsystem of adc ...
+Data-Fabric is a subsystem of ADC is an architecture that connects Data Lakes between
+the Data Centers and focuses on sharing Application Data across Data Centers, or possibly
+moving applications to the appropriate Data Centers to run the application.
+
+The Operations Manager is responsible for configuring and setting up the Data Frabric.
+
+This should be transparent to the Application and Application Developer.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Cloud-Stack/Data-Fabric/UseCases.png)
 
@@ -12,7 +18,7 @@ Data-Fabric is a subsystem of adc ...
 
 ### Users 
 
-* [User](User)
+* [Operations Manager](Actor-Operations-Manager)
 
 ![Image](./Solution/Cloud-Stack/Data-Fabric/UserInteraction.png)
 

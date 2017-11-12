@@ -1,10 +1,13 @@
-# Notification Gateway
+Notification Gateway is a subsystem of Connection Services of the Automotive Data Center.
+The Notification Gateway connects external Systems that are "Notified" when specific events
+happen in the data center. They can subscribe to specific events based on criteria established
+through the Notification Gateway. A snippet of code can run in the data center that 
+publishes events to the pubsub bus.
 
-Notification Gateway is a subsystem of adc ...
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Service-Stack/Connection-Services/Notification-Gateway/UseCases.png)
 
@@ -12,7 +15,7 @@ Notification Gateway is a subsystem of adc ...
 
 ### Users 
 
-* [User](User)
+* [External System](Actor-External-System)
 
 ![Image](./Solution/Service-Stack/Connection-Services/Notification-Gateway/UserInteraction.png)
 

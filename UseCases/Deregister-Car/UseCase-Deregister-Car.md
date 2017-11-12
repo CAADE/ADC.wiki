@@ -1,10 +1,9 @@
-# Deregister-Car
-
-_Description_
+Deregister Car from the Data Center. This can happen when the car changes geographical 
+boundries, or when the Car is decommissioned.
 
 ## Actors
 
-* _Actors_
+* [Automobile](Actor-Automobile)
 
 ## Activities
 

@@ -1,10 +1,8 @@
-# DynamicMapping
-
-_Description_
+Dynamic Mapping gathers maps from the cars that are part of the Automotive Data Center.
 
 ## Actors
 
-* _Actors_
+* [Autoobile](Actor-Automobile)
 
 ## Activities
 

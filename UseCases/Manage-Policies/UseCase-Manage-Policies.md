@@ -1,10 +1,9 @@
-# Manage-Policies
-
-_Description_
+Manage Policies is a Use Case that allows the Operations Manager to manage policies in several
+parts of the Architecture.
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-Opeerations-Manager)
 
 ## Activities
 

@@ -9,8 +9,4 @@ This are the top level use cases for the Automotive Data Center.
 * [Manage Infrastructure](UseCases-Manage-Infrastructure)
 * [Manage Services](UseCases-Manage-Services)
 
-![Image](UseCases/UseCases.png]
-
-## Scenarios
-
-###
+![Image](UseCases/UseCases.png)

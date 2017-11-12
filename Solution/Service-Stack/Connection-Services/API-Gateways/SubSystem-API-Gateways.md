@@ -1,10 +1,10 @@
-# API Gateways
-
-API Gateways is a subsystem of adc ...
+API Gateways is a subsystem of Connection Services of the Automotive Data Center.
+The API Gateway allows Exernal Systems the write application that connect to Data and Services 
+in the Automotive Data Center. All users of the API Gateway should be authenticated.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Service-Stack/Connection-Services/API-Gateways/UseCases.png)
 

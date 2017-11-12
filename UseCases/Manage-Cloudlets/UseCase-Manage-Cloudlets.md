@@ -1,10 +1,8 @@
-# Manage-Cloudlets
-
-_Description_
+Manage Cloudlets allows the Operations Manager to connect multiple Data Centers together.
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-Operations-Manager)
 
 ## Activities
 

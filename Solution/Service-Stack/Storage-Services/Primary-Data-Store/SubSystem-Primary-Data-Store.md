@@ -1,10 +1,11 @@
-# Primary Data Store
-
-Primary Data Store is a subsystem of adc ...
+Primary Data Store is a subsystem of Storage Services of the Automotive Data Center.
+The Primary Data Store is used for the API Gateway, Notification Gateway and AI Framework.
+The Primary Data Store should be the most prevalent data for the applications in the Data
+Center.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Service-Stack/Storage-Services/Primary-Data-Store/UseCases.png)
 

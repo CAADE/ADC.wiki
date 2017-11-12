@@ -1,5 +1,3 @@
-# Service-Stack
-
 Service Stack is a subsystem of Automotive Data Center. 
 It contains the services for the Automotive Data Center that provides frameworks to develope new 
 applications for the automotive industry. The Services Stack is built to work on top of the

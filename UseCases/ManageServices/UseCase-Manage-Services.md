@@ -1,10 +1,10 @@
-# ManageServices
-
-_Description_
+Manage Services is a use case that allows the Stack Developer and Operations Manager manage
+services in the Data Center.
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-Operations-Manager)
+* [Stack Developer](Actor-Stack-Developer)
 
 ## Activities
 

@@ -1,10 +1,10 @@
-# Raw Storage
-
-Raw Storage is a subsystem of adc ...
+Raw Storage is a subsystem of Storage Services of the Automotive Data Center.
+The Raw Storage stores the raw data coming in from the cars. The data is a replica of the
+data directly from the Vehicles.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Service-Stack/Storage-Services/Raw-Storage/UseCases.png)
 

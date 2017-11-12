@@ -1,10 +1,9 @@
-# Report-Accident
-
-_Description_
+Report and Accident is a use case that allows the Automobile to report an accident to the
+Data Center.
 
 ## Actors
 
-* _Actors_
+* [Automobile](Actor-Autobobile)
 
 ## Activities
 

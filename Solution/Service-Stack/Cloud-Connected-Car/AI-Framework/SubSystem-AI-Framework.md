@@ -1,10 +1,9 @@
-# AI Framework
-
-AI Framework is a subsystem of adc ...
+Artificial Intelligence Framework is a subsystem of Service Stack of the Automotive Data Center.
+The AI Framework allows applications to "Learn" from data in the data center.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](Solution/Service-Stack/Cloud-Connected-Car/AI-Framework/UseCases.png)
 

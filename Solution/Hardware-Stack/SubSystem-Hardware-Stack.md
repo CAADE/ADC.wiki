@@ -1,5 +1,3 @@
-# Hardware-Stack
-
 Hardware Stack is a subsystem of Automotive Data Center and includes the definition of
 a small set of rack configurations, switch and storage for the applications running
 in the data center.

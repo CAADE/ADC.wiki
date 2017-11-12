@@ -9,7 +9,7 @@ response vehicle.
 * [Report Accident](UseCase-Report-Accident)
 * [Alert Emergency Vehicle](UseCase-Alert-Emergency-Vehicle)
 
-![Image](./Actors/Alert Systems/UseCases.png)
+![Image](./Actors/Alert-Systems/UseCases.png)
 
 ## Activities
 

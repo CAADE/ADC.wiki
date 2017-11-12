@@ -1,10 +1,10 @@
-# Manage-Data-Coordination
-
-_Description_
+Manage Data Coordination allows the Operations Manager to connect multiple Data Centers
+together and gives them the ability to move data between the Data Centers based on
+Policies.
 
 ## Actors
 
-* _Actors_
+* [Operation Manager](Actor-Operations-Manager)
 
 ## Activities
 

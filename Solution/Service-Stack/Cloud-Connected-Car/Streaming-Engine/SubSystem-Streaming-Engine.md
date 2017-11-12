@@ -1,10 +1,10 @@
-# Streaming Engine
-
-Streaming Engine is a subsystem of adc ...
+Streaming Engine is a subsystem of Cloud Connected Car of the Automotive Data Center.
+The Streaming Engine connects the Ingestion Engine to the Connection Services specifically
+the Alert and Notification Gateways.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Service-Stack/Cloud-Connected-Car/Streaming-Engine/UseCases.png)
 

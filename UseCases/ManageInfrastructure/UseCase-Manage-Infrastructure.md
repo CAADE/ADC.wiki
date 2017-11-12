@@ -1,10 +1,9 @@
-# ManageInfrastructure
-
-_Description_
+Manage Infrastructure is a use case that allows the Operations Manager the ability to manage
+the infrasturucre in the Data Center.
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-Operations-Manager)
 
 ## Activities
 

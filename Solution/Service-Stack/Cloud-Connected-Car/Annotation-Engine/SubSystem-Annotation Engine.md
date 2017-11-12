@@ -1,10 +1,10 @@
-# Annotation Engine
-
-Annotation Engine is a subsystem of adc ...
+Annotation Engine is a subsystem of Connected Car Cloud of the Automotive Data Center.
+The Annotation Engine adds meta-data to the data streamed into the Data Center from the 
+Vehicle.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Service-Stack/Cloud-Connected-Car/Annotation-Engine/UseCases.png)
 

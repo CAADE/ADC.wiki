@@ -1,17 +1,15 @@
-# Architectural Overview
-
 The Automotive Data Center is developed to handle new and existing use cases of the automotive 
 industry include but not limited to Autonomous Driving (ADAS), Telemetry, Alert Systems, and 
 new usage models that have not been yet developed to monetize data.
 
 ## [Users](Actors)
 
- * [Alert System](Actor-Alert-Systems)
- * [Application Developer](Actor-Application-Developer)
- * [Automobile](Actor-Automobile)
- * [External Systems](Actor-External-Systems)
- * [Operation Manager](Actor-Operation-Manager)
- * [Stack Developer](Actor-Stack-Developer)
+* [Alert System](Actor-Alert-Systems)
+* [Application Developer](Actor-Application-Developer)
+* [Automobile](Actor-Automobile)
+* [External Systems](Actor-External-Systems)
+* [Operation Manager](Actor-Operation-Manager)
+* [Stack Developer](Actor-Stack-Developer)
 
 ## High level Use Cases
 

@@ -1,10 +1,8 @@
-# InVehicleInfomatics
-
-_Description_
+In Vehicle Infomatics is a Use Model of the Automotive Data Center.
 
 ## Actors
 
-* _Actors_
+* [Automobile](Actor-Automobile)
 
 ## Activities
 

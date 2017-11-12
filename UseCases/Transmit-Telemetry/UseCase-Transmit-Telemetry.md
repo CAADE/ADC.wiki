@@ -1,10 +1,8 @@
-# Transmit-Telemetry
-
-_Description_
+Transmit Telemetry is a use case that allows the Automobile to transmit data to the Data Center.
 
 ## Actors
 
-* _Actors_
+* [Automobile](Actor-Automobile)
 
 ## Activities
 

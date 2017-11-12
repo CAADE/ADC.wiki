@@ -1,10 +1,9 @@
-# Manage-Data-Exchange
-
-_Description_
+Manage Data Exchange is a use case that gives the Operations Manager the ability to 
+configure and set up the Data Exchange SubSystem.
 
 ## Actors
 
-* _Actors_
+* [Operations Manager](Actor-Operations-Manager)
 
 ## Activities
 

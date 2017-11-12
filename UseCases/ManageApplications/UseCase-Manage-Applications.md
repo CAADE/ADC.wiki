@@ -1,10 +1,10 @@
-# ManageApplications
-
-_Description_
+Manage Applications is a use case that allows the Application Developer and Operations Manager
+to manage applications.
 
 ## Actors
 
-* _Actors_
+* [Application Developer](Actor-Applications-Developer)
+* [Operations Manager](Actor-Operations-Manager)
 
 ## Activities
 

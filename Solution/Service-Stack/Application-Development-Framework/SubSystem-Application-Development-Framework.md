@@ -1,10 +1,13 @@
-# Application Development Framework
+Application Development Framework is a subsystem of Service Stack of the Automotive Data Center.
+The framework gives the Application Developer the ability to develop new services and applications
+reusing existing services.
 
-Application Development Framework is a subsystem of adc ...
+The application framework should include patterns and guidelines to developer applications
+for the Automotive Data Center.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Service-Stack/Application-Development-Framework/UseCases.png)
 

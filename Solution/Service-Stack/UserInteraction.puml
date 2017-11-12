@@ -1,6 +1,7 @@
 @startuml
-actor User
 
-User -> "Service-Stack": UseCase
+actor Vehicle
+
+Vehicle -> "Service Stack": Transmit Telemetry
 
 @enduml

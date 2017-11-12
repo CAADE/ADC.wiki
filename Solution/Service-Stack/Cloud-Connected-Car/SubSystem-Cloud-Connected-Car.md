@@ -1,10 +1,11 @@
-# Service-Stack/Cloud-Connected-Car
-
-Service-Stack/Cloud-Connected-Car is a subsystem of adc ...
+Cloud Connected Car is a subsystem of the Service Stack in the Automotive Data Center.
+The Cloud Connected Car is contains services that connect the car to the Data Center,
+transform data, learn from the data, store the data and stream the data to the 
+Connection Services.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Service-Stack/Cloud-Connected-Car/UseCases.png)
 

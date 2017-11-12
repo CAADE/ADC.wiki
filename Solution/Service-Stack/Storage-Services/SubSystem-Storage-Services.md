@@ -1,10 +1,11 @@
-# Service-Stack/Storage-Services
-
-Service-Stack/Storage-Services is a subsystem of adc ...
+Storage Services is a subsystem of Service Stack of the Automotive Data Center.
+This include Storage Services for Raw Storage, Primary and Secondary Storage.
+This should leverage the [Data Lake](SubSystem-Data-Lake) of the 
+[Cloud Stack](SubSystem-Cloud-Stack).
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Service-Stack/Storage-Services/UseCases.png)
 
@@ -12,7 +13,7 @@ Service-Stack/Storage-Services is a subsystem of adc ...
 
 ### Users 
 
-* [User](User)
+* [Operations Manager](Actor-Operations-Manager)
 
 ![Image](./Solution/Service-Stack/Storage-Services/UserInteraction.png)
 

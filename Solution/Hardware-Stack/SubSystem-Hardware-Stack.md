@@ -6,7 +6,7 @@ in the data center.
 
 ## Use Cases
 
-* 
+* TBD
 
 ![Image](./Solution/Hardware-Stack/UseCases.png)
 

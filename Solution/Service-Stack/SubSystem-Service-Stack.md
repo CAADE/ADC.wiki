@@ -7,7 +7,7 @@ applications for the automotive industry. The Services Stack is built to work on
 
 ## Use Cases
 
-* 
+* TBD 
 
 ![Image](./Solution/Service-Stack/UseCases.png)
 

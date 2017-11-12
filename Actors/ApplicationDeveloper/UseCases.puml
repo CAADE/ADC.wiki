@@ -2,10 +2,10 @@
 
 left to right direction
 
-:ApplicationDeveloper: as Actor
+:Application Developer: as Actor
 
-rectangle "system.name" {
-    (Use Case) as U1
+rectangle "Automotive Data Center" {
+    (Manage Applications) as U1
 }
 
 Actor --> U1

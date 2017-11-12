@@ -2,12 +2,16 @@
 
 left to right direction
 
-:Alert Systems: as Actor
+:Alert Systems: as Alert
+:Vehicle: as Car
 
-rectangle "system.name" {
-    (Use Case) as U1
+rectangle "Automotive Data Center" {
+    (Report Accident) as U1
+    (Alert Emergency Vehicle) as U2
 }
 
-Actor --> U1
+Car --> U1
+U1 --> U2
+U2 --> Alert
 
 @enduml

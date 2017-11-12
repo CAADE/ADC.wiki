@@ -1,20 +1,23 @@
 @startuml
 |Alert Systems|
 start
-|#ffffaa|system.name|
-fork
-:Create Application Stack;
-:Modify Application Stack;
-:Version Application Stack;
-fork again
-:Create Service Stack;
-:Modify Service Stack;
-:Version Service Stack;
-fork end
-|#aaffff|Application Manager|
-:Test Application Stack;
-:Create an Application;
-:Launch an Application in an environment;
-:Kill Application and Services;
+|#ffffaa|Automotive Data Center|
+:Register Alert System;
+stop
+|#ffaaaa|Vehicle|
+start
+:Drive;
+:Crash;
+|Automotive Data Center|
+:Report Accident;
+:Ingestion Engine;
+:Streaming Engine;
+:Determine Location;
+:Get Photo;
+:Lookup Alert Systems;
+|Alert Systems|
+:Notify Alert Systems;
+:Find Emergency Response Vehicle;
+:Dispatch Emergency Repsonse Vehicle;
 stop
 @enduml

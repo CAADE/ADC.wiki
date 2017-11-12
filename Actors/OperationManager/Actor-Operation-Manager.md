@@ -1,28 +1,19 @@
-# OperationManager
-_Description_
-
+The Operations Manager manages the Infrastructure and monitors the services and applications.
+The [Common Cloud Core](https://www.github.com/CAADE/C3/wiki) architecture has a extended
+description of the [Operations Manager](https://github.com/CAADE/C3/wiki/Actor-OperationsManager)
+Use Cases and Activities.
 ## Use Cases
 
-* _UseCases_
+* [Manage Infrastructure](UseCase-Manage-Infrastructure)
 
-![Image](./Actors/OperationManager/UseCases.png)
-
-## Activities
-
-_description_
-
-![Image](./Actors/OperationManager/Activity.png)
+![Image](https://github.com/CAADE/C3/wiki/Actors/OperationsManager/UseCases.png)
 
 ## Workflow
 
-_description_
+The [Common Cloud Core] architecture has details about the
+[Operations Manager](https://github.com/CAADE/C3/wiki/Actor-OperationsManager)
+please folow the links to get more information. 
 
-![Image](./Actors/OperationManager/Workflow.png)
+![Image](https://github.com/CAADE/C3/wiki/Actors/OperationsManager/Workflow.png)
 
-## User Interface
 
-TBD
-
-## Command Line Interface
-
-TBD

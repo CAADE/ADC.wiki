@@ -2,11 +2,16 @@
 
 
 partition "Automobile"  #cccccc {
-  (*) --> "Start Here"
+  (*) --> "Drive Car"
+  "Drive Car" --> "Cross Geo Borders"
 }
 
-partition "system.name" #ffaaaa {
-  "Start Here" --> "Here"
+partition "Automotive Data Center" #aaffaa {
+  (*) --> "Register Car"
+  "Drive Car" --> "Transmit Telemetry"
+  "Cross Geo Borders" --> "Switch Data Center"
+  "Switch Data Center" --> "Deregister Car"
+  "Deregister Car" --> "Register Car"
 }
 
 @enduml

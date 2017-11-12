@@ -1,10 +1,16 @@
 * [Overview](Home)
 * [Use Cases](UseCases)
   * Application Use Cases
+      * [Alert Emergency Vehicle](UseCase-Alert-Emergency-Vehicle)
       * [ADAS](UseCase-ADAS)
+      * [Deregister Car](UseCase-Deregister-Car)
       * [Dynamic Mapping](UseCase-DynmaicMapping)
-      * [In Vehicle Infomatics](UseCases-In-Venhicle-Infomatics)
-      * [Telematics](UseCases-Telematics)
+      * [In Vehicle Infomatics](UseCase-In-Venhicle-Infomatics)
+      * [Report Accident](UseCase-Report-Accident)
+      * [Register Car](UseCase-Register-Car)
+      * [Switch Data Center](UseCase-Switch-Data-Center)
+      * [Telematics](UseCase-Telematics)
+      * [Transmit Telemetry](UseCase-Transmit-Telemetry)
   * Operation Use Cases
       * [Coordinate Data Across Clouds](UseCase-Manage-Data-Coordination)
       * [Exchange Data](UseCase-Manage-Data-Exchange)

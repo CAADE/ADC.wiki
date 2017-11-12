@@ -2,12 +2,14 @@
 
 left to right direction
 
-:StackDeveloper: as Actor
+:Stack Developer: as Car
 
-rectangle "system.name" {
-    (Use Case) as U1
+rectangle "Automotive Data Center" #aaffaa {
+    (Manage Application Stacks) as U1
+    (Manage Services) as U2
 }
 
-Actor --> U1
+Car --> U1
+Car --> U2
 
 @enduml
